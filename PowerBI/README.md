@@ -1,17 +1,17 @@
-Healthcare Billing Dashboard – Power BI
+# AXON Healthcare – Billing & Revenue Analytics
 
-Project Overview
+## Project Overview
+An interactive Power BI dashboard focused on analyzing healthcare billing and revenue performance.
 
-This dashboard analyzes healthcare billing data and provides insights into hospital financial performance.
-
-Key Analysis
-
-- Total billing amount
+## Key Analysis
+- Total amount billed
+- Total patient payments
 - Insurance coverage
-- Patient payments
 - Outstanding amounts
+- Average billing amount
+- Payment completion percentage
+- Monthly billing trends
 - Payment status analysis
 
-Tool Used
-
+## Tool Used
 Microsoft Power BI
