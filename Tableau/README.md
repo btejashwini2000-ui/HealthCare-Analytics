@@ -1,17 +1,18 @@
-Hospital Operations Dashboard – Tableau
+# Hospital Operations Overview
 
-Project Overview
+## Project Overview
+An interactive Tableau dashboard designed to analyze hospital operations and patient visit performance.
 
-This dashboard provides insights into hospital operations using healthcare data.
+## Key Analysis
+- Total and completed visits
+- Active doctors
+- Average visit duration
+- Total revenue billed
+- Treatment success rate
+- Monthly patient visit trends
+- Department-wise visits
+- Visit type distribution
+- Billing and outstanding amounts
 
-Key Analysis
-
-- Hospital visit trends
-- Patient analysis
-- Doctor and department analysis
-- Treatment outcomes
-- Laboratory test analysis
-
-Tool Used
-
+## Tool Used
 Tableau Desktop
